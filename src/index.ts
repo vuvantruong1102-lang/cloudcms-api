@@ -16,6 +16,7 @@ import videosRoutes from './routes/videos';
 import mediaFoldersRoutes from './routes/media-folders';
 import documentsRoutes from './routes/documents';
 import libraryRoutes from './routes/library';
+import importRoutes from './routes/import';
 
 const app = new Hono<AppEnv>();
 
@@ -49,6 +50,7 @@ app.route('/api/videos', videosRoutes);
 app.route('/api/media-folders', mediaFoldersRoutes);
 app.route('/api/documents', documentsRoutes);
 app.route('/api/library', libraryRoutes);
+app.route('/api/import', importRoutes);
 
 app.onError((err, c) => {
   console.error('Error:', err);
